@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.2,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.0,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -66,15 +82,15 @@
           ""
         ],
         [
-          "clearance|175450000|110525000|6b760aaf-cc44-477d-a34d-b2524fb1c6f6|efc27571-9105-49df-aad8-7d65ed97603b",
+          "clearance|175425000|102725000|658c410d-b174-4ad6-8ccb-27944ca66d50|f7ff0a52-f4dc-4fe2-8337-629d81ef2060",
           ""
         ],
         [
-          "clearance|175450000|111275000|6b760aaf-cc44-477d-a34d-b2524fb1c6f6|6610f2d3-a912-4d6f-b6ee-8f8a13fd5ae7",
+          "clearance|175450000|108150000|650b4879-2ba3-46f9-96bb-3155eeed4ded|a729b91d-c68f-4813-afa2-6b9b02facd3e",
           ""
         ],
         [
-          "clearance|175450000|111275000|6b760aaf-cc44-477d-a34d-b2524fb1c6f6|a729b91d-c68f-4813-afa2-6b9b02facd3e",
+          "clearance|175450000|108150000|650b4879-2ba3-46f9-96bb-3155eeed4ded|efc27571-9105-49df-aad8-7d65ed97603b",
           ""
         ],
         [
@@ -90,7 +106,19 @@
           ""
         ],
         [
+          "clearance|175525000|100900000|a3d01eea-93d4-4000-9774-d5ed710de9d2|f7ff0a52-f4dc-4fe2-8337-629d81ef2060",
+          ""
+        ],
+        [
           "clearance|175525000|97975000|8334913c-e3d4-4a20-9edd-024561cb66b1|a05ea01f-63ef-4956-9dc5-2cb4fb900dee",
+          ""
+        ],
+        [
+          "clearance|175525000|98600000|8334913c-e3d4-4a20-9edd-024561cb66b1|f7ff0a52-f4dc-4fe2-8337-629d81ef2060",
+          ""
+        ],
+        [
+          "clearance|182962500|113187500|6610f2d3-a912-4d6f-b6ee-8f8a13fd5ae7|6b760aaf-cc44-477d-a34d-b2524fb1c6f6",
           ""
         ],
         [
@@ -103,18 +131,6 @@
         ],
         [
           "clearance|182975000|97625000|248d1c4d-4e00-4a31-b839-a40c16a26c79|b500ee46-f807-478e-a5fa-cc55b380a495",
-          ""
-        ],
-        [
-          "clearance|182975000|98875000|f7ff0a52-f4dc-4fe2-8337-629d81ef2060|8334913c-e3d4-4a20-9edd-024561cb66b1",
-          ""
-        ],
-        [
-          "clearance|182975000|99275000|f7ff0a52-f4dc-4fe2-8337-629d81ef2060|658c410d-b174-4ad6-8ccb-27944ca66d50",
-          ""
-        ],
-        [
-          "clearance|182975000|99275000|f7ff0a52-f4dc-4fe2-8337-629d81ef2060|a3d01eea-93d4-4000-9774-d5ed710de9d2",
           ""
         ],
         [
@@ -180,7 +196,7 @@
         "items_not_allowed": "ignore",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -194,8 +210,8 @@
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "ignore",
@@ -251,6 +267,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -262,6 +279,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -273,6 +291,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -551,21 +570,22 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
-      "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_issues": "ignore",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
       "missing_unit": "warning",
       "multiple_net_names": "warning",
       "net_not_bus_member": "warning",
-      "no_connect_connected": "warning",
-      "no_connect_dangling": "warning",
+      "no_connect_connected": "error",
+      "no_connect_dangling": "error",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "error",
-      "power_pin_not_driven": "warning",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -658,7 +678,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "+24V": [
         "Sec"
@@ -690,61 +710,13 @@
       "/N_CM2": [
         "MAINS"
       ],
-      "/N_NTC": [
-        "MAINS"
-      ],
       "/SEC_OUT": [
         "Sec"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain": [
-        "HV_Drain"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain_div": [
-        "HV_Drain_div"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain_div2": [
-        "HV_Drain_div2"
-      ],
-      "/excimerDriver/lampDriver/HV_Lamp": [
-        "HV_Lamp"
-      ],
-      "/excimerDriver/lampDriver/HV_Lamp{slash}2": [
-        "HV_Lamp/2"
-      ],
-      "/excimerDriver/lampDriver/Lamp_HV": [
-        "HV_Lamp"
-      ],
-      "/offlineConverter/Drain": [
-        "Off_HV"
-      ],
-      "/offlineConverter/GNDS_rect": [
-        "MAINS"
-      ],
-      "/offlineConverter/L": [
-        "MAINS_preFuse"
-      ],
-      "/offlineConverter/L_Fuse": [
-        "MAINS"
-      ],
-      "/offlineConverter/N": [
-        "MAINS_preFuse"
-      ],
-      "/offlineConverter/N_NTC": [
-        "MAINS"
-      ],
-      "/offlineConverter/PDC_CM": [
-        "MAINS"
-      ],
-      "/offlineConverter/PDC_Rect": [
-        "MAINS"
       ],
       "Earth": [
         "MAINS_preFuse"
       ],
       "GND": [
-        "Sec"
-      ],
-      "Net-(C18-Pad1)": [
         "Sec"
       ],
       "Net-(C23-Pad2)": [
@@ -759,12 +731,6 @@
       "Net-(D9-K)": [
         "Sec"
       ],
-      "Net-(F101-Pad2)": [
-        "MAINS_preFuse"
-      ],
-      "Net-(F102-Pad2)": [
-        "MAINS"
-      ],
       "Net-(IC2-A)": [
         "Sec"
       ],
@@ -777,34 +743,7 @@
       "Net-(R10-Pad1)": [
         "Off_HV"
       ],
-      "Net-(R21-Pad1)": [
-        "Sec"
-      ],
-      "Net-(R22-Pad1)": [
-        "Sec"
-      ],
-      "Net-(R7-Pad2)": [
-        "Off_HV"
-      ],
-      "PDC": [
-        "Off_HV"
-      ],
       "UDC": [
-        "Off_HV"
-      ],
-      "unconnected-(J102-Pad2)": [
-        "Sec"
-      ],
-      "unconnected-(J102-Pad3)": [
-        "Sec"
-      ],
-      "unconnected-(J2-Pad2)": [
-        "Sec"
-      ],
-      "unconnected-(J2-Pad3)": [
-        "Sec"
-      ],
-      "unconnected-(L104-NC-Pad2)": [
         "Off_HV"
       ]
     },

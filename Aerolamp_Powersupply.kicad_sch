@@ -9418,16 +9418,6 @@
 		)
 		(uuid "28139440-2125-4cdc-83a0-e49c90152bd7")
 	)
-	(label "Earth"
-		(at 26.67 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2dc3ad30-6745-43b1-8251-5c68e0702c80")
-	)
 	(label "FB"
 		(at 30.48 124.46 0)
 		(effects
@@ -9666,7 +9656,7 @@
 			(justify left bottom)
 		)
 		(uuid "4f5c947c-f597-4476-ad24-d780c182b1cf")
-		(property "Netzklasse" "Off_HV"
+		(property "Netclass" "Off_HV"
 			(at 163.83 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9700,7 +9690,7 @@
 			(justify right bottom)
 		)
 		(uuid "6057da6b-00bc-4229-acfe-b372657f66b1")
-		(property "Netzklasse" "MAINS_preFuse"
+		(property "Netclass" "MAINS_preFuse"
 			(at 61.214 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9734,7 +9724,7 @@
 			(justify left bottom)
 		)
 		(uuid "ac106735-6ffd-4bf8-898e-31913a82fc79")
-		(property "Netzklasse" "Sec"
+		(property "Netclass" "Sec"
 			(at 172.466 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9769,7 +9759,7 @@
 			(justify left bottom)
 		)
 		(uuid "fdd41115-2927-4ddf-9f65-d2fa721ed7b4")
-		(property "Netzklasse" "MAINS"
+		(property "Netclass" "MAINS"
 			(at 52.6796 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31182,7 +31172,7 @@
 		(dnp no)
 		(uuid "c89a4213-52ff-49a1-993d-ca6e9ade23f8")
 		(property "Reference" "IC2"
-			(at 172.974 141.224 0)
+			(at 171.196 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31192,7 +31182,7 @@
 			)
 		)
 		(property "Value" "SFH6156-3"
-			(at 173.228 153.67 0)
+			(at 174.752 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
