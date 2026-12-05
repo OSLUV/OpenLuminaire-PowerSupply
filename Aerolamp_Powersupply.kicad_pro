@@ -158,11 +158,11 @@
           ""
         ],
         [
-          "unconnected_items|198000000|116000000|F.Cu|4|2be77201-53ca-4d88-97cb-dae84bbbb275|1e6ca975-6ee4-4df1-a1f2-b9a2fd21f9dc",
+          "unconnected_items|198100000|116000000|F.Cu|4|971837b7-4b23-4d46-b97f-d678f94a1556|1e6ca975-6ee4-4df1-a1f2-b9a2fd21f9dc",
           ""
         ],
         [
-          "unconnected_items|201000000|113000000|F.Cu|4|5ccbd82a-2afa-418a-a843-9f7d09ad9d04|2275d28d-5892-47b1-bc4d-e48cae749b5e",
+          "unconnected_items|202450000|113488526|F.Cu|4|2b97260f-bfa9-4726-866c-f0ad2584821e|2feb4a37-f0f6-4d74-af0a-b01b2a8ad39d",
           ""
         ]
       ],
@@ -855,7 +855,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -973,14 +973,8 @@
         },
         {
           "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
+          "label": "manufacturer_part_number",
+          "name": "manufacturer_part_number",
           "show": true
         },
         {
@@ -1009,20 +1003,8 @@
         },
         {
           "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Operating Temperature",
           "name": "Operating Temperature",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Part Number",
-          "name": "Part Number",
           "show": false
         },
         {
@@ -1161,7 +1143,7 @@
           "group_by": false,
           "label": "LCSC Part Number",
           "name": "LCSC Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,

@@ -7,12 +7,10 @@
         "bom_format_preset_name": "CSV",
         "bom_preset_name": "",
         "description": "",
-        "exclude_dnp": false,
+        "exclude_dnp": true,
         "field_delimiter": ",",
         "fields_group_by": [
-          "Value",
-          "${DNP}",
-          "Footprint"
+          "manufacturer_part_number"
         ],
         "fields_labels": [
           "Reference",
@@ -89,18 +87,19 @@
           "IOut1 (mA)",
           "#",
           "Manufacturer Part Number",
-          "Description"
+          "Description",
+          "manufacturer_part_number"
         ],
         "fields_ordered": [
           "Reference",
           "${QUANTITY}",
           "Value",
-          "${DNP}",
+          "__${DNP}",
           "__${EXCLUDE_FROM_BOM}",
           "__${EXCLUDE_FROM_BOARD}",
-          "Footprint",
+          "__Footprint",
           "__Datasheet",
-          "Manufacturer_Part_Number",
+          "__Manufacturer_Part_Number",
           "__LCSC Part Number",
           "__Article",
           "__C",
@@ -166,7 +165,8 @@
           "__IOut1 (mA)",
           "__${ITEM_NUMBER}",
           "__Manufacturer Part Number",
-          "__Description"
+          "__Description",
+          "manufacturer_part_number"
         ],
         "filter_string": "",
         "group_symbols": true,
@@ -209,6 +209,7 @@
       "settings": {
         "board_only": false,
         "board_outlines_chaining_epsilon": 0.01,
+        "component_filter": "",
         "cut_vias_in_body": false,
         "description": "",
         "export_board_body": true,
@@ -219,11 +220,14 @@
         "export_soldermask": false,
         "export_tracks": false,
         "export_zones": false,
+        "extra_pad_thickness": true,
         "fill_all_vias": false,
         "format": "step",
         "fuse_shapes": true,
+        "has_user_origin": false,
         "include_dnp": true,
         "include_unspecified": true,
+        "net_filter": "",
         "occt_format": 0,
         "optimize_step": false,
         "output_filename": "${PROJECTNAME}.step",
@@ -235,8 +239,10 @@
         "use_pcb_center_origin": true,
         "user_origin.x": 157.5,
         "user_origin.y": 100.0,
+        "variant": "",
         "vrml_model_dir": "",
-        "vrml_relative_paths": false
+        "vrml_relative_paths": false,
+        "vrml_units": "m"
       },
       "type": "pcb_export_3d"
     },
@@ -259,7 +265,8 @@
         "plot_drawing_sheet": true,
         "show_hop_over": false,
         "use_background_color": true,
-        "variant_name": ""
+        "variant_name": "",
+        "variant_names": []
       },
       "type": "sch_export_plot_pdf"
     },
@@ -332,7 +339,8 @@
         "subtract_solder_mask_from_silk": false,
         "use_drill_origin": true,
         "use_protel_file_extension": true,
-        "use_x2_format": true
+        "use_x2_format": true,
+        "variant": ""
       },
       "type": "pcb_export_gerbers"
     },
@@ -402,7 +410,8 @@
         "sketch_dnp_footprints_on_fab_layers": true,
         "sketch_pads_on_fab_layers": false,
         "subtract_solder_mask_from_silk": false,
-        "use_drill_origin": false
+        "use_drill_origin": false,
+        "variant": ""
       },
       "type": "pcb_export_pdf"
     },
@@ -471,7 +480,8 @@
         "sketch_dnp_footprints_on_fab_layers": true,
         "sketch_pads_on_fab_layers": false,
         "subtract_solder_mask_from_silk": false,
-        "use_drill_origin": false
+        "use_drill_origin": false,
+        "variant": ""
       },
       "type": "pcb_export_pdf"
     },

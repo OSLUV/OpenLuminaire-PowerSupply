@@ -8,7 +8,7 @@
 		(title "Aerolamp Offline Converter")
 		(date "2026-10-09")
 		(rev "1.0")
-		(company "AEROLAMP  (L. Fauth / Hansmann electronic)")
+		(company "AEROLAMP (L. Fauth / Hansmann electronic)")
 	)
 	(lib_symbols
 		(symbol "C_1"
@@ -9794,7 +9794,7 @@
 		(dnp no)
 		(uuid "01d9f967-4342-4c1c-93f3-09f9b27236e9")
 		(property "Reference" "R12"
-			(at 58.166 92.964 90)
+			(at 56.388 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9804,7 +9804,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 55.626 92.71 90)
+			(at 56.388 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10066,17 +10066,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
-			(at 53.34 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 53.34 92.71 90)
 			(hide yes)
@@ -10089,6 +10078,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 53.34 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 53.34 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -10477,17 +10477,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC1206KKX7RBBB103"
-			(at 100.33 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 100.33 88.9 0)
 			(hide yes)
@@ -10500,6 +10489,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 100.33 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AC1206KKX7RBBB103"
 			(at 100.33 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -10812,17 +10812,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 107.95 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 107.95 64.77 0)
 			(hide yes)
@@ -10835,6 +10824,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 107.95 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 107.95 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10927,17 +10927,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "EKXL401ELL270MK20S"
-			(at 209.55 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 209.55 50.8 0)
 			(hide yes)
@@ -10950,6 +10939,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 209.55 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "EKXL401ELL270MK20S"
 			(at 209.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10983,7 +10983,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "086f72e7-a6f0-46b8-8960-b78a8ae307a0")
 		(property "Reference" "TP9"
@@ -11359,17 +11359,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC1206FR-07330KL"
-			(at 107.95 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 107.95 85.09 0)
 			(hide yes)
@@ -11382,6 +11371,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AC1206FR-07330KL"
 			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11693,17 +11693,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " BZX384C27-E3-08 "
-			(at 139.7 153.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 139.7 153.67 90)
 			(hide yes)
@@ -11716,6 +11705,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 139.7 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BZX384C27-E3-08"
 			(at 139.7 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -12104,17 +12104,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM"
-			(at 139.7 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 139.7 140.97 90)
 			(hide yes)
@@ -12127,6 +12116,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 139.7 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 139.7 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -12160,7 +12160,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2200d90a-3e29-4c87-a00d-acd029774a71")
 		(property "Reference" "H2"
@@ -12186,7 +12186,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:Hansmann__Mounting_M3_NPTH_Vias_09fcbcc243"
+		(property "Footprint" "Library:m3_mounting_hole"
 			(at 25.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -12759,17 +12759,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603JRNPO0BN101"
-			(at 29.21 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 29.21 133.35 0)
 			(hide yes)
@@ -12782,6 +12771,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 29.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CC0603JRNPO0BN101"
 			(at 29.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13094,17 +13094,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 163.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 163.83 64.77 0)
 			(hide yes)
@@ -13117,6 +13106,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 163.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 163.83 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13426,17 +13426,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07220RL"
-			(at 139.7 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 139.7 128.27 90)
 			(hide yes)
@@ -13449,6 +13438,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 139.7 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-07220RL"
 			(at 139.7 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -13482,7 +13482,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2a1b7410-6945-4188-a3e8-15593819cc81")
 		(property "Reference" "TP16"
@@ -13856,17 +13856,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "643495-2"
-			(at 19.05 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 19.05 52.07 0)
 			(hide yes)
@@ -13879,6 +13868,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 19.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "643495-2"
 			(at 19.05 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13915,7 +13915,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2a796d80-e018-4d64-a8ee-824d507f2393")
 		(property "Reference" "H4"
@@ -13941,7 +13941,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:Hansmann__Mounting_M3_NPTH_Vias_09fcbcc243"
+		(property "Footprint" "Library:m3_mounting_hole"
 			(at 20.32 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -14313,7 +14313,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2ba52339-46f9-4a28-901a-5ea8e77cf752")
 		(property "Reference" "TP7"
@@ -14425,7 +14425,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 238.506 160.782 0)
+			(at 235.712 160.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14687,17 +14687,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-074K7L"
-			(at 232.41 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 232.41 157.48 0)
 			(hide yes)
@@ -14710,6 +14699,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 232.41 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-074K7L"
 			(at 232.41 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14747,7 +14747,7 @@
 		(dnp no)
 		(uuid "2e6da63f-1592-44cc-99ea-bb8028d6d22f")
 		(property "Reference" "R23"
-			(at 223.266 157.226 90)
+			(at 220.98 154.432 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14757,7 +14757,7 @@
 			)
 		)
 		(property "Value" "27k"
-			(at 223.52 154.686 90)
+			(at 225.298 154.432 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15019,17 +15019,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0727KL"
-			(at 223.52 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 223.52 152.4 90)
 			(hide yes)
@@ -15042,6 +15031,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 223.52 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-0727KL"
 			(at 223.52 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -15155,7 +15155,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2fe373c8-1f17-4908-a8f0-6616fc953242")
 		(property "Reference" "#PWR09"
 			(at 161.29 127 0)
@@ -15169,7 +15168,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 161.29 125.73 0)
+			(at 156.972 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15235,7 +15234,7 @@
 		(dnp yes)
 		(uuid "300b1d35-7bd5-4999-b735-60f136c035ac")
 		(property "Reference" "R1"
-			(at 105.156 137.922 0)
+			(at 108.966 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15245,7 +15244,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R47 5% 1206"
+		(property "Value" "0R47 1206"
 			(at 113.03 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15509,17 +15508,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RL1206FR-7W0R47L"
-			(at 107.95 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 107.95 143.51 0)
 			(hide yes)
@@ -15532,6 +15520,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 107.95 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RL1206FR-7W0R47L"
 			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -15647,7 +15646,7 @@
 		(dnp no)
 		(uuid "354f193a-7134-4cc6-9e63-b04918be8edc")
 		(property "Reference" "R6"
-			(at 86.614 134.874 90)
+			(at 82.296 138.684 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15657,7 +15656,7 @@
 			)
 		)
 		(property "Value" "6k8"
-			(at 86.36 137.414 90)
+			(at 82.042 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15919,17 +15918,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-076K8L"
-			(at 86.36 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 86.36 139.7 90)
 			(hide yes)
@@ -15942,6 +15930,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 86.36 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-076K8L"
 			(at 86.36 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -15979,7 +15978,7 @@
 		(dnp no)
 		(uuid "356e3fdc-184a-4e2a-a9ef-9a675ca3c6a1")
 		(property "Reference" "C14"
-			(at 159.512 136.144 0)
+			(at 159.766 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15989,7 +15988,7 @@
 			)
 		)
 		(property "Value" "220p"
-			(at 161.036 138.176 0)
+			(at 160.02 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16251,17 +16250,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC0603JRNPO0BN221"
-			(at 154.94 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 154.94 135.89 0)
 			(hide yes)
@@ -16274,6 +16262,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 154.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AC0603JRNPO0BN221"
 			(at 154.94 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -16323,7 +16322,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 215.9 155.956 90)
+			(at 213.614 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16586,17 +16585,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R0BB103"
-			(at 214.63 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 214.63 152.4 90)
 			(hide yes)
@@ -16609,6 +16597,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 214.63 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CC0603KRX7R0BB103"
 			(at 214.63 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -17074,17 +17073,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 60.96 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 60.96 88.9 0)
 			(hide yes)
@@ -17097,6 +17085,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 60.96 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -17485,17 +17484,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 231.14 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 231.14 107.95 0)
 			(hide yes)
@@ -17508,6 +17496,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 231.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 231.14 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -17819,17 +17818,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN330"
-			(at 71.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 71.12 146.05 0)
 			(hide yes)
@@ -17842,6 +17830,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 71.12 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CC0603JRNPO9BN330"
 			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -18228,17 +18227,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
-			(at 148.59 162.56 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 148.59 162.56 0)
 			(hide yes)
@@ -18251,6 +18239,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 148.59 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-071KL"
 			(at 148.59 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18358,42 +18357,6 @@
 		)
 		(property "Mouser Part Number" "871-B72207S2301K101"
 			(at 557.15 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/EPCOS-TDK/B72207S2301K101?qs=xN3cbABbNRYd7lm30fFKQQ%3D%3D"
-			(at 657.15 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TDK"
-			(at 757.15 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "B72207S2301K101"
-			(at 857.15 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18636,6 +18599,28 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 60.96 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 60.96 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "B72207S2301K101"
 			(at 60.96 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -18947,17 +18932,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC1206JKNPOCBN330"
-			(at 115.57 138.43 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 115.57 138.43 90)
 			(hide yes)
@@ -18970,6 +18944,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 115.57 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CC1206JKNPOCBN330"
 			(at 115.57 138.43 90)
 			(hide yes)
 			(show_name no)
@@ -19003,7 +18988,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "49effdec-1bf7-4f7d-91d3-fe06d42670d2")
 		(property "Reference" "TP15"
@@ -19455,17 +19440,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07390KL"
-			(at 148.59 148.59 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 148.59 148.59 90)
 			(hide yes)
@@ -19478,6 +19452,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 148.59 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-07390KL"
 			(at 148.59 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -19578,7 +19563,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GBU4J"
+		(property "RDC max. (Ω)" ""
 			(at 190.5 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -19589,7 +19574,7 @@
 				)
 			)
 		)
-		(property "RDC max. (Ω)" ""
+		(property "manufacturer_part_number" "GBU4J"
 			(at 190.5 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -19984,17 +19969,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM"
-			(at 45.72 106.68 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 45.72 106.68 90)
 			(hide yes)
@@ -20007,6 +19981,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 45.72 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 45.72 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -20096,17 +20081,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0697H0400-02"
-			(at 46.99 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 46.99 60.96 90)
 			(hide yes)
@@ -20119,6 +20093,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 46.99 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "0697H0400-02"
 			(at 46.99 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -20244,7 +20229,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC817-40"
+		(property "Value" "BC817-40,215"
 			(at 39.624 98.8061 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20268,7 +20253,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
+		(property "Datasheet" ""
 			(at 48.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -20280,7 +20265,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+		(property "Description" "NPN Transistor, SOT-23"
 			(at 48.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -20511,17 +20496,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BC817-40,215"
-			(at 48.26 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 48.26 96.52 0)
 			(hide yes)
@@ -20534,6 +20508,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 48.26 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BC817-40,215"
 			(at 48.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -20927,17 +20912,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MKS4G031003F00K"
-			(at 121.92 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 121.92 109.22 0)
 			(hide yes)
@@ -20950,6 +20924,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 121.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "MKS4G031003F00K"
 			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20983,7 +20968,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6e5f8b38-f906-484b-b68c-fe2d8543e925")
 		(property "Reference" "TP5"
@@ -21081,7 +21066,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6e70da9c-e95a-46c0-bc93-71b852756023")
 		(property "Reference" "H3"
@@ -21107,7 +21092,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:Hansmann__Mounting_M3_NPTH_Vias_09fcbcc243"
+		(property "Footprint" "Library:m3_mounting_hole"
 			(at 15.24 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -21678,17 +21663,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
-			(at 242.57 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 242.57 144.78 90)
 			(hide yes)
@@ -21701,6 +21675,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 242.57 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-07100KL"
 			(at 242.57 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -21734,7 +21719,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "75079113-0012-4e29-8dc4-fb3412152f51")
 		(property "Reference" "TP8"
@@ -21914,7 +21899,7 @@
 		(dnp no)
 		(uuid "786a78e8-ae4c-4002-9954-8faae8f78573")
 		(property "Reference" "C117"
-			(at 170.434 137.922 0)
+			(at 170.18 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21925,7 +21910,7 @@
 			)
 		)
 		(property "Value" "4n7 Y1"
-			(at 172.974 137.922 0)
+			(at 179.578 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22188,17 +22173,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 171.45 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 171.45 128.27 0)
 			(hide yes)
@@ -22211,6 +22185,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 171.45 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 171.45 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -22244,7 +22229,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7a7bdbbd-cdae-4e21-9fa2-94ce5c61afb8")
 		(property "Reference" "TP11"
@@ -22641,17 +22626,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BX320"
-			(at 201.93 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 201.93 104.14 0)
 			(hide yes)
@@ -22664,6 +22638,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 201.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BX320_R1"
 			(at 201.93 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22697,7 +22682,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7e1c7ed0-52f9-4a09-9ea1-60ed69ae2369")
 		(property "Reference" "TP4"
@@ -22795,7 +22780,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7e3a9d6a-e054-47d6-a9f9-632071262e93")
 		(property "Reference" "TP13"
@@ -22984,17 +22969,6 @@
 		)
 		(property "Match Code" "WE-CMB"
 			(at 154.94 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "744821039"
-			(at 154.94 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23356,17 +23330,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "744821039"
-			(at 102.87 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 102.87 52.07 0)
 			(hide yes)
@@ -23379,6 +23342,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "744821039"
 			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -23423,7 +23397,7 @@
 		(dnp no)
 		(uuid "7e94fafc-796c-4d00-bb9e-c525feba9cc9")
 		(property "Reference" "R22"
-			(at 241.046 132.334 90)
+			(at 240.792 135.128 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23433,7 +23407,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 241.3 134.874 90)
+			(at 241.046 139.192 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23684,18 +23658,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
-			(at 241.3 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
+		(property "LCSC Part Number" "C98220"
 			(at 241.3 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -23718,6 +23681,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 241.3 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 241.3 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -24029,17 +24003,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 19.05 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 19.05 118.11 0)
 			(hide yes)
@@ -24052,6 +24015,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 19.05 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 19.05 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -24157,42 +24131,6 @@
 		)
 		(property "Mouser Part Number" "871-B57235S0509M000"
 			(at 74.93 557.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/EPCOS-TDK/B57235S0509M000?qs=AKDv8POSxR001FUcTQlcYw%3D%3D"
-			(at 74.93 657.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TDK"
-			(at 74.93 757.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "B57235S0509M000"
-			(at 74.93 857.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24446,6 +24384,28 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 60.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 60.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "B57235S0509M000"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -24757,17 +24717,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
-			(at 29.21 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 29.21 118.11 0)
 			(hide yes)
@@ -24780,6 +24729,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 29.21 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 29.21 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -25111,17 +25071,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RGF1M"
-			(at 104.14 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 104.14 107.95 0)
 			(hide yes)
@@ -25134,6 +25083,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 104.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RGF1M"
 			(at 104.14 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -25167,7 +25127,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8925bfe9-28d8-4e26-81e7-9b46f88a4279")
 		(property "Reference" "TP3"
@@ -25348,7 +25308,7 @@
 		(dnp no)
 		(uuid "8d4451b0-ba5c-4e0b-8cb6-a67383f1e54b")
 		(property "Reference" "D9"
-			(at 228.092 139.954 90)
+			(at 227.838 140.208 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25359,7 +25319,7 @@
 			)
 		)
 		(property "Value" "5V6"
-			(at 228.092 142.494 90)
+			(at 227.838 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25622,17 +25582,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BZX384C5V6-E3-08"
-			(at 226.06 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 226.06 142.24 90)
 			(hide yes)
@@ -25645,6 +25594,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 226.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BZX384C5V6-E3-08"
 			(at 226.06 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -26033,17 +25993,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC1206FR-07330KL"
-			(at 107.95 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 107.95 92.71 0)
 			(hide yes)
@@ -26056,6 +26005,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 107.95 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AC1206FR-07330KL"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -26165,7 +26125,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -26445,17 +26405,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "STD3NK80ZT4"
-			(at 105.41 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 105.41 130.81 0)
 			(hide yes)
@@ -26468,6 +26417,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 105.41 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "STD3NK80ZT4"
 			(at 105.41 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -26506,10 +26466,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "95b411ce-c92c-48d7-8108-358e1e378bec")
 		(property "Reference" "D4"
-			(at 55.88 99.0599 90)
+			(at 55.118 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26520,7 +26479,7 @@
 			)
 		)
 		(property "Value" "16V"
-			(at 55.88 101.5999 90)
+			(at 54.864 101.092 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26783,17 +26742,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BZX384C16-E3-18"
-			(at 53.34 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 53.34 100.33 90)
 			(hide yes)
@@ -26806,6 +26754,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 53.34 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "BZX384C16-E3-18"
 			(at 53.34 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -26922,7 +26881,7 @@
 		(dnp no)
 		(uuid "9cf7df8c-d480-4c35-b69d-f7de71160046")
 		(property "Reference" "J102"
-			(at 275.59 118.1099 0)
+			(at 272.542 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26933,7 +26892,7 @@
 			)
 		)
 		(property "Value" "B02B-XASK-1"
-			(at 265.938 124.714 0)
+			(at 265.938 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26987,7 +26946,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B02B-XASK-1"
+		(property "RDC max. (Ω)" ""
 			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -26998,7 +26957,7 @@
 				)
 			)
 		)
-		(property "RDC max. (Ω)" ""
+		(property "manufacturer_part_number" "B02B-XASK-1"
 			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -27047,7 +27006,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 310VAC X2"
+		(property "Value" "100nF 305VAC X2"
 			(at 74.422 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27311,17 +27270,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B32921C3104M189"
-			(at 82.55 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 82.55 50.8 0)
 			(hide yes)
@@ -27334,6 +27282,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 82.55 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "B32921C3104M189"
 			(at 82.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -27801,17 +27760,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC1206FR-07220RL"
-			(at 119.38 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 119.38 127 0)
 			(hide yes)
@@ -27824,6 +27772,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 119.38 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC1206FR-07220RL"
 			(at 119.38 127 0)
 			(hide yes)
 			(show_name no)
@@ -28133,17 +28092,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-072K2L"
-			(at 148.59 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 148.59 135.89 90)
 			(hide yes)
@@ -28156,6 +28104,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 148.59 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-072K2L"
 			(at 148.59 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -28204,7 +28163,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 159.258 130.556 0)
+			(at 157.988 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28545,17 +28504,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC1206FR-07220RL"
-			(at 119.38 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 119.38 134.62 0)
 			(hide yes)
@@ -28568,6 +28516,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 119.38 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC1206FR-07220RL"
 			(at 119.38 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -28693,17 +28652,6 @@
 		)
 		(property "Match Code" "WE-CMB"
 			(at 198.12 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "744821039"
-			(at 198.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29065,17 +29013,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "744821039"
-			(at 146.05 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 146.05 52.07 0)
 			(hide yes)
@@ -29088,6 +29025,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 146.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "744821039"
 			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -29127,7 +29075,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b6fe72bd-0438-4606-b991-f1c1e8407dd1")
 		(property "Reference" "TP12"
@@ -29229,7 +29177,7 @@
 		(dnp no)
 		(uuid "b831915c-5fe5-477b-b1ae-a1806ad72dd4")
 		(property "Reference" "R2"
-			(at 101.854 137.922 0)
+			(at 98.806 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29239,7 +29187,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R33 5% 1206"
+		(property "Value" "0R33 1206"
 			(at 113.03 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29503,17 +29451,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RL1206FR-7W0R33L"
-			(at 102.87 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 102.87 143.51 0)
 			(hide yes)
@@ -29526,6 +29463,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 102.87 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RL1206FR-7W0R33L"
 			(at 102.87 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -29564,7 +29512,7 @@
 		(dnp no)
 		(uuid "b9fecea4-e93c-4c7e-9e72-7e0d61db8b4b")
 		(property "Reference" "R20"
-			(at 204.724 143.764 90)
+			(at 206.248 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29574,7 +29522,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 207.264 143.51 90)
+			(at 206.248 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29836,17 +29784,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
-			(at 209.55 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 209.55 143.51 90)
 			(hide yes)
@@ -29859,6 +29796,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 209.55 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 209.55 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -29974,7 +29922,7 @@
 		(dnp no)
 		(uuid "bbfc7b3e-1d5b-4175-ab30-054e1e82d1a2")
 		(property "Reference" "C22"
-			(at 216.916 143.51 90)
+			(at 219.456 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29985,7 +29933,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 218.694 144.018 90)
+			(at 219.71 143.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30248,17 +30196,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
-			(at 222.25 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 222.25 142.24 90)
 			(hide yes)
@@ -30271,6 +30208,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 222.25 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 222.25 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -30582,17 +30530,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "35ZLJ330M8X20"
-			(at 271.78 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 271.78 107.95 0)
 			(hide yes)
@@ -30605,6 +30542,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 271.78 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "35ZLJ330M8X20"
 			(at 271.78 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -30915,17 +30863,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC0805FR-7W56RL"
-			(at 86.36 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 86.36 130.81 90)
 			(hide yes)
@@ -30938,6 +30875,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 86.36 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AC0805FR-7W56RL"
 			(at 86.36 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -30971,11 +30919,11 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c3bfaee1-5622-46a1-beeb-ca7ef41b9556")
 		(property "Reference" "TP1"
-			(at 252.476 123.444 90)
+			(at 251.46 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30985,7 +30933,7 @@
 			)
 		)
 		(property "Value" "24V"
-			(at 252.476 125.984 90)
+			(at 251.46 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31069,7 +31017,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c413fccd-d123-42fa-b654-a673e9bc2cd6")
 		(property "Reference" "TP10"
@@ -31181,7 +31129,7 @@
 				)
 			)
 		)
-		(property "Value" "SFH6156-3"
+		(property "Value" "SFH6156-3T"
 			(at 174.752 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31240,42 +31188,6 @@
 		)
 		(property "Mouser Part Number" "782-SFH6156-3"
 			(at 167.64 640.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SFH6156-3?qs=xCMk%252BIHWTZNcqmFxlIhrAw%3D%3D"
-			(at 167.64 740.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Vishay"
-			(at 167.64 840.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SFH6156-3T"
-			(at 167.64 940.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31528,6 +31440,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 184.15 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "SFH6156-3T"
+			(at 184.15 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5393e70a-cd84-47fb-b984-c8650a81c62b")
 		)
@@ -31559,7 +31493,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c94d6676-3947-44a1-b6fe-c59f8788bc6d")
 		(property "Reference" "#PWR017"
 			(at 194.31 125.73 0)
@@ -31573,7 +31506,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 124.46 0)
+			(at 197.866 121.412 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31913,17 +31846,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CHV1206-JW-105ELF"
-			(at 29.21 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 29.21 107.95 0)
 			(hide yes)
@@ -31936,6 +31858,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 29.21 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "CHV1206-JW-105ELF"
 			(at 29.21 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -32247,17 +32180,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 251.46 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 251.46 107.95 0)
 			(hide yes)
@@ -32270,6 +32192,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 251.46 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 251.46 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -32580,17 +32513,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-073K3L"
-			(at 217.17 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 217.17 137.16 90)
 			(hide yes)
@@ -32603,6 +32525,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 217.17 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-073K3L"
 			(at 217.17 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -32636,7 +32569,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dbc6609e-916f-400e-a004-463309a9286f")
 		(property "Reference" "TP6"
@@ -33012,17 +32945,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC1206FR-0710RL"
-			(at 100.33 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 100.33 100.33 0)
 			(hide yes)
@@ -33035,6 +32957,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 100.33 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC1206FR-0710RL"
 			(at 100.33 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -33068,7 +33001,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "e003955c-0788-4a5a-b87d-9ae3400b4409")
 		(property "Reference" "TP14"
@@ -33236,44 +33169,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "onsemi"
-			(at 64.77 616.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "NCP12510ASN65T1G"
-			(at 64.77 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Mouser Part Number" "863-NCP12510ASN65T1G"
 			(at 64.77 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/NCP12510ASN65T1G?qs=OycAS1CGnlhu23OVgmWa3A%3D%3D"
-			(at 64.77 916.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33550,6 +33447,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "NCP12510ASN65T1G"
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0eb95b3c-bd55-41e8-b8f9-34ac86f2d5c4")
 		)
@@ -33600,7 +33519,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AZ431LANTR"
+		(property "Value" "AZ431LANTR-G1"
 			(at 207.772 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33623,7 +33542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/tl431_96f4227865.pdf"
+		(property "Datasheet" ""
 			(at 203.454 157.988 0)
 			(hide yes)
 			(show_name no)
@@ -33866,17 +33785,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AZ431LANTR-G1"
-			(at 209.55 158.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 209.55 158.75 90)
 			(hide yes)
@@ -33889,6 +33797,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 209.55 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "AZ431LANTR-G1"
 			(at 209.55 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -34204,17 +34123,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 115.57 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 115.57 64.77 0)
 			(hide yes)
@@ -34227,6 +34135,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 115.57 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -34538,17 +34457,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 241.3 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 241.3 107.95 0)
 			(hide yes)
@@ -34561,6 +34469,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 241.3 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 241.3 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -34609,7 +34528,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 310VAC X2"
+		(property "Value" "100nF 305VAC X2"
 			(at 119.38 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34873,17 +34792,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B32921C3104M189"
-			(at 121.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 121.92 52.07 0)
 			(hide yes)
@@ -34896,6 +34804,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 121.92 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "B32921C3104M189"
 			(at 121.92 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -35055,7 +34974,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Offline Flyback Transformers  NEW"
+		(property "Description" "Offline Flyback Transformers"
 			(at 171.45 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -35104,18 +35023,6 @@
 		)
 		(property "Series" "WE-OLTI"
 			(at 184.15 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Part Number" "7508112341"
-			(at 184.15 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35365,17 +35272,6 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer_Part_Number" "7508112341"
-			(at 171.45 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 171.45 109.22 0)
 			(hide yes)
@@ -35388,6 +35284,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 171.45 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "7508112341"
 			(at 171.45 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -35724,17 +35631,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 151.13 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 151.13 64.77 0)
 			(hide yes)
@@ -35747,6 +35643,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 151.13 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 151.13 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -36058,17 +35965,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GMC21X5R106K50NT"
-			(at 67.31 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 67.31 88.9 0)
 			(hide yes)
@@ -36081,6 +35977,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 67.31 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "GMC21X5R106K50NT"
 			(at 67.31 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -36114,7 +36021,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fb0b455c-ba37-4a5a-abc2-f8dac51227dd")
 		(property "Reference" "H1"
@@ -36140,7 +36047,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:Hansmann__Mounting_M3_NPTH_Vias_09fcbcc243"
+		(property "Footprint" "Library:m3_mounting_hole"
 			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -36733,17 +36640,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RGF1M"
-			(at 132.08 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 132.08 110.49 0)
 			(hide yes)
@@ -36756,6 +36652,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 132.08 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RGF1M"
 			(at 132.08 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -36871,7 +36778,7 @@
 		(dnp no)
 		(uuid "ff6f2077-71c3-4f3f-a920-44c4a2e8c579")
 		(property "Reference" "R84"
-			(at 86.868 147.828 90)
+			(at 81.788 143.764 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36881,7 +36788,7 @@
 			)
 		)
 		(property "Value" "56k"
-			(at 86.36 142.494 90)
+			(at 81.788 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37143,17 +37050,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0756KL"
-			(at 86.36 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 86.36 144.78 90)
 			(hide yes)
@@ -37166,6 +37062,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 86.36 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-0756KL"
 			(at 86.36 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -37475,17 +37382,6 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07680KL"
-			(at 242.57 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 242.57 152.4 90)
 			(hide yes)
@@ -37498,6 +37394,17 @@
 			)
 		)
 		(property "RDC max. (Ω)" ""
+			(at 242.57 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "RC0603FR-07680KL"
 			(at 242.57 152.4 90)
 			(hide yes)
 			(show_name no)
