@@ -12939,17 +12939,6 @@
 				(xyz -0 -0 -90)
 			)
 		)
-		(model "${KIPRJMOD}/packages3D/643495-2_2cc440fe50.stp"
-			(offset
-				(xyz 0 0 3)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -90)
-			)
-		)
 	)
 	(footprint "Library:B72207S2301K101"
 		(layer "F.Cu")
@@ -12969,7 +12958,7 @@
 			)
 		)
 		(property "Value" "B72207S2301K101"
-			(at 2.5 0.85 270)
+			(at 2.5 0.85 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9d357fee-22a6-42e6-9035-d802238b9ab7")
@@ -12981,7 +12970,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/protection/voltage/lead-disk-varistor/data_sheet/70/db/var/siov_leaded_advanced.pdf"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b88182a1-bef3-406c-b9f2-bf641bd23ce6")
@@ -12993,7 +12982,7 @@
 			)
 		)
 		(property "Description" "Leaded Disk Varistors, Max. Operating Voltage [AC]=300Vrms, Max. Surge Current Imax(8/20us,1time)=1750A"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db15b24d-9d71-4de8-b4ea-46779c54ad38")
@@ -13518,7 +13507,7 @@
 			(uuid "4b205a23-0e1e-47ca-9b3e-99972109b177")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 0.85 270)
+			(at 2.5 0.85 90)
 			(layer "F.Fab")
 			(uuid "abe55094-67a0-4885-b430-bd5265c1405f")
 			(effects
@@ -13529,7 +13518,7 @@
 			)
 		)
 		(fp_text user "${VALUE}"
-			(at 2.275 -2.4 270)
+			(at 2.275 -2.4 90)
 			(layer "F.Fab")
 			(uuid "9271212c-aada-4ef0-90a3-abf94cad5441")
 			(effects
@@ -13570,13 +13559,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/packages3D/B72207S2301K101.stp"
 			(offset
-				(xyz 2.499999962 -0.8500000111 6.07000008)
+				(xyz 2.5 -0.85 5.57)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -15122,7 +15111,7 @@
 		(descr "B57235S0509M000-1")
 		(tags "Thermistor")
 		(property "Reference" "RT101"
-			(at 2.1 -3.95 270)
+			(at 2.1 -3.95 90)
 			(layer "F.SilkS")
 			(uuid "e6cc4553-ec75-4db1-9521-358175b0d6fb")
 			(effects
